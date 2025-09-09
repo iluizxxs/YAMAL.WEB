@@ -1,96 +1,153 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lamine Yamal - Estrela do Futuro</title>
-    <style>
-       body {
-    background-color: #f4f4f4;
-    color: #333;
-}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lamine Yamal - Estrela do Futuro</title>
 
-header {
-    background-color: #004D98; /* Azul Barça */
-    color: white;
-    padding: 20px;
-    text-align: center;
-}
+  <style>
+    body {
+      background-color: #f4f4f4;
+      color: #333;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
 
-nav {
-    background-color: #A50044; /* Grená Barça */
-    padding: 10px;
-    text-align: center;
-}
+    header {
+      background-color: #004D98;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
 
-nav a {
-    color: white;
-    margin: 0 15px;
-    text-decoration: none;
-    font-weight: bold;
-}
+    header .logo {
+      width: 80px;
+      height: auto;
+      margin-bottom: 10px;
+    }
 
-footer {
-    background-color: #004D98;
-    color: white;
-    text-align: center;
-    padding: 15px;
-}
+    nav {
+      background-color: #AA151B;
+      padding: 12px;
+      text-align: center;
+    }
 
-    </style>
+    nav a {
+      color: #F1BF00;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s, background-color 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #A50044;
+      color: rgb(0, 0, 0);
+      padding: 5px 10px;
+      border-radius: 5px;
+    }
+
+    main {
+      padding: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    section h2 {
+      color: #004D98;
+    }
+
+    .foto-jogador {
+      width: 300px;
+      object-fit: cover;
+      margin-right: 15px;
+    }
+
+    .galeria {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    footer {
+      background-color: #004D98;
+      color: rgb(255, 255, 255);
+      text-align: center;
+      padding: 15px;
+    }
+
+    a {
+      word-break: break-word;
+    }
+  </style>
 </head>
 <body>
 
 <header>
-    <img class="logo" src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg" alt="Logo FC Barcelona" />
-    <h1>Lamine Yamal</h1>
-    <p>O futuro do futebol começa agora</p>
+  <img class="logo" src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg" alt="Logo FC Barcelona" />
+  <h1>Lamine Yamal</h1>
+  <p>O futuro do futebol começa agora</p>
 </header>
 
 <nav>
-    <a href="#biografia">Biografia</a>
-    <a href="#estatisticas">Estatísticas</a>
-    <a href="#fotos">Fotos</a>
-    <a href="#videos">Vídeos</a>
-    <a href="#noticias">Notícias</a>
+  <a href="#biografia">Biografia</a>
+  <a href="#estatisticas">Estatísticas</a>
+  <a href="#fotos">Fotos</a>
+  <a href="#videos">Vídeos</a>
+  <a href="#noticias">Notícias</a>
 </nav>
 
 <main>
-    <section id="biografia">
-        <h2>Biografia</h2>
-        <p></p>
-    </section>
 
-    <section id="estatisticas">
-        <h2>Estatísticas</h2>
-        <ul>
-            <li>Idade: 18 anos</li>
-            <li>Clube: FC Barcelona</li>
-            <li>Posição: Atacante</li>
-            <li>Gols na temporada: 12</li>
-            <li>Assistências: 9</li>
-        </ul>
-    </section>
+  <section id="biografia">
+    <h2>Biografia</h2>
+    <p>
+      Lamine Yamal, nascido em 13 de julho de 2007, é um jovem prodígio do futebol espanhol. Atualmente joga como atacante no FC Barcelona e já é considerado uma das maiores promessas do futebol mundial. Com dribles rápidos, visão de jogo e maturidade além da idade, Yamal vem conquistando torcedores e especialistas.
+    </p>
+  </section>
 
-    <section id="fotos">
-        <h2>Fotos</h2>
-        <img src="https://platform.barcablaugranes.com/wp-content/uploads/sites/21/2025/08/gettyimages-2230483848.jpg?quality=90&strip=all&crop=0%2C0.0062492188476426%2C100%2C99.987501562305&w=2400" alt="Lamine Yamal em campo" width="300" height="auto" style="object-fit: cover;">
-<img src="https://cloudfront-us-east-1.images.arcpublishing.com/newr7/TIY63K2OQNBG7GNBLQMP2OVR7E.jpeg" alt="Yamal comemorando gol" width="300" height="auto" style="object-fit: cover;">
+  <section id="estatisticas">
+    <h2>Estatísticas</h2>
+    <ul>
+      <li><strong>Idade:</strong> 18 anos</li>
+      <li><strong>Clube:</strong> FC Barcelona</li>
+      <li><strong>Posição:</strong> Atacante</li>
+      <li><strong>Gols na temporada:</strong> 12</li>
+      <li><strong>Assistências:</strong> 9</li>
+    </ul>
+  </section>
 
-    </section>
+  <section id="fotos">
+    <h2>Fotos</h2>
+    <div class="galeria">
+      <img class="foto-jogador" src="https://media.gettyimages.com/id/2201977339/pt/foto/barcelona-spain-lamine-yamal-of-fc-barcelona-celebrates-after-assisting-robert-lewandowski-of.jpg?s=612x612&w=0&k=20&c=i1KhOZlBwBZkrn17fE4uMthfdm9Vddq3Gm0uVimvA3Y=" alt="Yamal em campo">
+      <img class="foto-jogador" src="https://media.gettyimages.com/id/2218820952/pt/foto/stuttgart-germany-lamine-yamal-of-spain-celebrates-scoring-his-teams-fifth-goal-during-the.jpg?s=612x612&w=0&k=20&c=c7G3jedjqViVtE9GxvawmL4VGjn6QMe45GMN-0KWV2U=" alt="Yamal comemorando gol">
+    </div>
+  </section>
 
-    <section id="noticias">
-        <h2>Últimas Notícias</h2>
-        <ul>
-            <li><a href="https://inmagazine.ig.com.br/esportes/candidato-a-bola-de-ouro-lamine-yamal-cita-neymar-em-entrevista/">Yamal cita Neymar em disputa pela bola de ouro</a></li>
-            <li><a href="https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/apos-festa-polemica-lamine-yamal-renova-com-o-barcelona-e-ganha-camisa-10/">Barcelona renova contrato de Lamine Yamal até 2030</a></li>
-            <li><a href="https://www.espn.com.br/futebol/laliga/artigo/_/id/15617249/yamal-marca-barcelona-leva-empate-rayo-perde-100-laliga">Yamal marca, mas Barcelona leva empate do Rayo</a></li>
-        </ul>
-    </section>
+  <section id="videos">
+    <h2>Vídeos</h2>
+    <p>Em breve, vídeos dos melhores momentos de Lamine Yamal serão adicionados aqui.</p>
+  </section>
+
+  <section id="noticias">
+    <h2>Últimas Notícias</h2>
+    <ul>
+      <li><a href="https://inmagazine.ig.com.br/esportes/candidato-a-bola-de-ouro-lamine-yamal-cita-neymar-em-entrevista/" target="_blank">Yamal cita Neymar em disputa pela Bola de Ouro</a></li>
+      <li><a href="https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/apos-festa-polemica-lamine-yamal-renova-com-o-barcelona-e-ganha-camisa-10/" target="_blank">Barcelona renova contrato de Lamine Yamal até 2030</a></li>
+      <li><a href="https://www.espn.com.br/futebol/laliga/artigo/_/id/15617249/yamal-marca-barcelona-leva-empate-rayo-perde-100-laliga" target="_blank">Yamal marca, mas Barcelona empata com o Rayo</a></li>
+    </ul>
+  </section>
+
 </main>
 
 <footer>
-    <p>© 2025 Página dedicada a Lamine Yamal. Criada por Luiz Carlos.</p>
+  <p>© 2025 Página dedicada a Lamine Yamal. Criada por Luiz Carlos.</p>
 </footer>
 
 </body>
